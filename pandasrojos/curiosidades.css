@@ -95,6 +95,15 @@ header{
     margin-right: 1%;
 }
 
+.video{
+    width: 50;
+    
+    border: 1px solid black;
+}
+
+
+
+
 .cajaDato{
     display: inline-block;
     width: 45%;
