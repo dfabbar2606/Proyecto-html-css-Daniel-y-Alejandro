@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Panda rojo</title>
+  <circle cx="14" cy="17" r="9" fill="#D9622B"/>
+  <circle cx="50" cy="17" r="9" fill="#D9622B"/>
+  <circle cx="14" cy="18" r="5" fill="#F7F2EA"/>
+  <circle cx="50" cy="18" r="5" fill="#F7F2EA"/>
+  <ellipse cx="32" cy="36" rx="23" ry="20" fill="#D9622B"/>
+  <ellipse cx="19" cy="43" rx="10" ry="9" fill="#F7F2EA"/>
+  <ellipse cx="45" cy="43" rx="10" ry="9" fill="#F7F2EA"/>
+  <ellipse cx="32" cy="46" rx="9" ry="8" fill="#F7F2EA"/>
+  <ellipse cx="23" cy="26" rx="3.5" ry="2.5" fill="#F7F2EA"/>
+  <ellipse cx="41" cy="26" rx="3.5" ry="2.5" fill="#F7F2EA"/>
+  <path d="M24 37 Q22 43 20 46" stroke="#7E2A12" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M40 37 Q42 43 44 46" stroke="#7E2A12" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="24" cy="34" r="3" fill="#2A1B14"/>
+  <circle cx="40" cy="34" r="3" fill="#2A1B14"/>
+  <circle cx="25" cy="33" r="1" fill="#fff"/>
+  <circle cx="41" cy="33" r="1" fill="#fff"/>
+  <ellipse cx="32" cy="42" rx="4" ry="3" fill="#2A1B14"/>
+  <path d="M32 45 Q32 49 28 49 M32 45 Q32 49 36 49" stroke="#2A1B14" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+</svg>
