@@ -98,7 +98,7 @@ header{
 .video{
     display: flex;
     width: 48%;
-    justify-content: flex-end;
+    flex-direction: column;
     border: 3px solid #B5441F;
     margin-top: 1%;
 }
