@@ -96,9 +96,8 @@ header{
 }
 
 .video{
-    width: 50;
-    
-    border: 1px solid black;
+    width: 48%;
+    border: 3px solid #B5441F;
 }
 
 
