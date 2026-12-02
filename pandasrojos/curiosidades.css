@@ -23,7 +23,7 @@ p{
     line-height: 1.6;
 }
 
-/* Cabecera y menu */
+
 header{
     font-family: Georgia, serif;
     background-color: #2A1B14;
@@ -87,7 +87,6 @@ header{
     font-size: 14px;
 }
 
-/* Solo para la pagina de curiosidades */
 .fotoMitad{
     display: inline-block;
     width: 48%;
