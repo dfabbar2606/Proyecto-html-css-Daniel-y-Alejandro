@@ -96,9 +96,9 @@ header{
 }
 
 .bloquederecha {
-    display: inline-block;
-    width: 48%;
-    vertical-align: top;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .bloquederecha img{
@@ -115,6 +115,7 @@ header{
     width: 100%;
     border: 3px solid #B5441F;
     box-sizing: border-box;
+    margin-top: auto;
 }
 
 
