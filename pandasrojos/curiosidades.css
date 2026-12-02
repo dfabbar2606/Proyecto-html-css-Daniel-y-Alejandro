@@ -107,8 +107,7 @@ header{
     display: block;
     width: 100%;
     border: 3px solid #B5441F;
-    box-sizing: border-box;
-    border-box: 0px;
+    box-sizing: border-box 1px;
     margin-bottom: 10px;
 
 }
