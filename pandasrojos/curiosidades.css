@@ -95,12 +95,28 @@ header{
     margin-right: 1%;
 }
 
-.video{
-    display: flex;
+.bloquederecha {
+    display: inline-block;
     width: 48%;
-    flex-direction: column;
+    vertical-align: top;
     border: 3px solid #B5441F;
-    margin-top: 1%;
+    margin-right: 1%;
+}
+
+.bloquederecha img{
+    display: block;
+    width: 100%;
+    border: 3px solid #B5441F;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+
+}
+
+.video{
+    display: block;
+    width: 100%;
+    border: 3px solid #B5441F;
+    box-sizing: border-box;
 }
 
 
