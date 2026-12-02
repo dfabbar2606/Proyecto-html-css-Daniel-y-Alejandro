@@ -97,7 +97,7 @@ header{
 
 .bloquederecha {
     display: inline-block;
-    width: 48%;
+    width: 40%;
     vertical-align: top;
     border: 3px solid #B5441F;
     margin-right: 1%;
@@ -105,7 +105,7 @@ header{
 
 .bloquederecha img{
     display: block;
-    width: 100%;
+    width: 40%;
     border: 3px solid #B5441F;
     box-sizing: border-box;
     margin-bottom: 10px;
